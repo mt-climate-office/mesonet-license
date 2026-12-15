@@ -90,8 +90,8 @@ and copy the wording above.
 |---|---|---|
 | User agreement (`climate.umt.edu/about/agreement/`) | mco-website, mco-website-next | `_pages/about/about_agreement.md`; `src/pages/about/agreement.astro` |
 | Mesonet citation (`climate.umt.edu/mesonet/citation/`) | mco-website, mco-website-next | `_pages/mesonet_citation.md`; `src/pages/mesonet/index.astro` (`#mesonet-cite`) |
-| Mesonet API, `mesonet2.climate.umt.edu/api/v2` | mesonet-db-rds | `api/app/app/main.py` (`license_info`) |
-| Mesonet API, legacy `mesonet.climate.umt.edu/api/v2` | mesonet_app | `apiv2/app/app/main.py` (`license_info`) |
+| Mesonet API, `mesonet.climate.umt.edu/api/v2` (also served as `mesonet2.`) | mesonet-db-rds | `api/app/app/main.py` (`license_info`) |
+| ~~Mesonet API, legacy on-prem~~ (retired at the 2026-12-15 DNS flip) | mesonet_app | `apiv2/app/app/main.py` (`license_info`) |
 | OGC API – Features | mesonet-ogc | `pygeoapi-config.yml` (`license`) |
 | data2 root (`/mesonet/`) | mco-aws | `stacks/mco-mesonet-bucket/public/README.md` |
 | data2 archive (`/mesonet/data/`) | mesonet-db-rds | `docs/archive-public-README.md` |
